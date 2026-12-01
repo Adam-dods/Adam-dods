@@ -1,20 +1,42 @@
 # Adam
 
-Independent cybersecurity researcher and security tool builder based in Morocco.
+Independent cybersecurity researcher and security tool builder, based in Morocco.
 
-I read source code, test behavior in controlled environments, and report what the evidence supports. I work with Rust, Go, Python, and PowerShell.
+I read source code, test behavior in controlled environments, and report what the evidence supports. I build with Rust, Go, Python, and PowerShell.
 
-## Featured project
+## Featured project: AXIOS
 
-**[AXIOS: Windows Investigation Platform](https://github.com/Adam-dods/axios-windows-investigation)**
+[**AXIOS**](https://github.com/Adam-dods/axios-windows-investigation) is an open-source, read-only Windows investigation tool. It collects security evidence across many layers of the OS, correlates related observations, and reports each finding with its sources and its visibility limits.
 
-An open-source, read-only tool that collects and correlates Windows security evidence, then reports findings with their sources and visibility limits. A missing signal is not a clean system.
+> A missing signal is not a clean system. An unusual observation is not a confirmed threat.
 
-[Source](https://github.com/Adam-dods/axios-windows-investigation) · [Latest release](https://github.com/Adam-dods/axios-windows-investigation/releases/latest) · [Architecture](https://github.com/Adam-dods/axios-windows-investigation/blob/main/Architecture.md)
+### Try it
+
+Download `axios-windows-investigation.cmd` from the [latest release](https://github.com/Adam-dods/axios-windows-investigation/releases/latest), compare its SHA-256 with the one on that page, then in Windows PowerShell:
+
+```powershell
+cd ~/Downloads
+.\axios-windows-investigation.cmd          # extracts only, starts no scan
+cd .\AXIOS\axios-windows-investigation
+.\axios.cmd -Mode User
+```
+
+A matching checksum confirms that the download matches the published digest; it does not prove the software is safe. Review the source or test in a VM first.
+
+### What has been validated
+
+From the [v2026.11.28 release record](https://github.com/Adam-dods/axios-windows-investigation/releases/tag/v2026.11.28):
+
+| Check | Result |
+|---|---|
+| Administrator run on one Windows 11 PC | 42/42 stages; 11 important findings, 10 context observations, 2 collection gaps |
+| Packaged CMD run on Windows Server 2022 | 59 reports, 6 partial, 0 failed |
+
+Partial results are reported as partial, not hidden. These are results from specific environments, not a guarantee for every PC.
 
 ## How I work
 
-- Evidence first: I distinguish observed behavior from conclusions and state what remains unknown.
-- Controlled testing and responsible disclosure: I test only where authorized and report security issues privately.
+- **Evidence first:** I separate observed behavior from conclusions and state what remains unknown.
+- **Authorized testing, private disclosure:** I test only where permitted and report security issues privately.
 
-For security issues in my projects, follow the instructions in each repository's `SECURITY.md`.
+For security issues in my projects, follow each repository's `SECURITY.md`.
