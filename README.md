@@ -4,6 +4,8 @@ Independent cybersecurity researcher and security tool builder, based in Morocco
 
 I read source code, test behavior in controlled environments, and report what the evidence supports. I build with Rust, Go, Python, and PowerShell.
 
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+
 ## Featured project: AXIOS
 
 [**AXIOS**](https://github.com/Adam-dods/axios-windows-investigation) is an open-source, read-only Windows investigation tool. It collects security evidence across many layers of the OS, correlates related observations, and reports each finding with its sources and its visibility limits.
