@@ -20,7 +20,7 @@ An open-source, **read-only** Windows investigation tool. It collects security e
 
 > *A missing signal is not a clean system. An unusual observation is not a confirmed threat.*
 
-| | |
+| Property | Details |
 |---|---|
 | **Platform** | Windows |
 | **Built with** | Rust and PowerShell |
@@ -62,7 +62,7 @@ From the [v2026.11.28 release record](https://github.com/Adam-dods/axios-windows
 
 ## How I work
 
-| | |
+| Principle | Practice |
 |---|---|
 | **Evidence first** | I separate observed behavior from conclusions and state what remains unknown. |
 | **Authorized testing** | I test only where permitted. |
