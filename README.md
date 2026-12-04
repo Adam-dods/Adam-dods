@@ -16,7 +16,7 @@ I read source code, test behavior in controlled environments, and report what th
 
 ## Featured project: AXIOS
 
-An open-source, **read-only** Windows investigation tool. It collects security evidence across many layers of the OS, correlates related observations, and reports each finding with its sources and its visibility limits.
+A source-available, **read-only** Windows investigation tool. It collects security evidence across many layers of the OS, correlates related observations, and reports each finding with its sources and its visibility limits.
 
 > *A missing signal is not a clean system. An unusual observation is not a confirmed threat.*
 
@@ -24,11 +24,11 @@ An open-source, **read-only** Windows investigation tool. It collects security e
 |---|---|
 | **Platform** | Windows |
 | **Built with** | Rust and PowerShell |
-| **License** | Apache 2.0 |
+| **License** | Apache 2.0 with Commons Clause v1.0 (no resale) for v2026.12.04; earlier releases retain Apache 2.0 |
 | **Behavior** | Investigates and reports. It never kills processes, deletes files, or changes settings. |
-| **Latest release** | [v2026.11.28](https://github.com/Adam-dods/axios-windows-investigation/releases/latest) |
+| **Latest release** | [v2026.12.04](https://github.com/Adam-dods/axios-windows-investigation/releases/latest) |
 
-[Source](https://github.com/Adam-dods/axios-windows-investigation) · [Architecture](https://github.com/Adam-dods/axios-windows-investigation/blob/main/Architecture.md) · [Release notes](https://github.com/Adam-dods/axios-windows-investigation/releases/tag/v2026.11.28)
+[Source](https://github.com/Adam-dods/axios-windows-investigation) · [Architecture](https://github.com/Adam-dods/axios-windows-investigation/blob/main/Architecture.md) · [Release notes](https://github.com/Adam-dods/axios-windows-investigation/releases/tag/v2026.12.04)
 
 ### Try it
 
@@ -43,20 +43,21 @@ An open-source, **read-only** Windows investigation tool. It collects security e
    .\axios.cmd -Mode User
    ```
 
+For a full investigation, open PowerShell as Administrator in the extracted folder and run `.\axios.cmd -Mode Administrator`. Use `.\axios.cmd -Mode Network` for network evidence or `.\axios.cmd -Mode Results` to reopen the latest assessment.
+
 > [!IMPORTANT]
 > A matching checksum confirms the download matches the published digest. It does not prove the software is safe. Review the source or test in a VM first.
 
 ### What has been validated
 
-From the [v2026.11.28 release record](https://github.com/Adam-dods/axios-windows-investigation/releases/tag/v2026.11.28):
+From the [v2026.12.04 release record](https://github.com/Adam-dods/axios-windows-investigation/releases/tag/v2026.12.04):
 
 | Check | Result |
 |---|---|
 | Administrator run on one Windows 11 PC | 42/42 stages; 11 important findings, 10 context observations, 2 collection gaps |
-| Packaged CMD run on Windows Server 2022 | 59 reports, 6 partial, 0 failed |
 
 > [!NOTE]
-> Partial results are reported as partial, not hidden. These come from specific environments and are not a guarantee for every PC.
+> The universal file audit was partial at its candidate cap. These results describe one Windows 11 environment, not detection accuracy on every PC.
 
 ---
 
