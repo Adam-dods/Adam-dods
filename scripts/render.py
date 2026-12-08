@@ -67,6 +67,9 @@ def project(d):
     p += [t(893,138,f"★ {d['repo_stars']}   ● {d['language']}",14,GREEN,'normal','end')]
     return svg(157,p,'AXIOS project card')
 
+def format_days(n):
+    return f"{n} day" if n == 1 else f"{n} days"
+
 def activity(d):
     p=box(206)+[t(25,29,'> ACTIVITY',16,GREEN),t(25,48,'LAST 26 WEEKS',11,MUTED)]
     palette=['#25333f','#164934','#22744b','#38a96a','#86e8a8']
@@ -75,7 +78,7 @@ def activity(d):
             n=day['contributionCount']
             lvl=0 if n==0 else 1 if n<=2 else 2 if n<=5 else 3 if n<=9 else 4
             p.append(r(25+x*21,62+day['weekday']*17,17,13,palette[lvl],2))
-    for i,(label,value) in enumerate([('CURRENT STREAK',f"{d['current']} days"),('BEST STREAK',f"{d['best']} days"),('PAST 12 MONTHS',d['total'])]):
+    for i,(label,value) in enumerate([('CURRENT STREAK',format_days(d['current'])),('BEST STREAK',format_days(d['best'])),('PAST 12 MONTHS',d['total'])]):
         y=57+i*47
         p += [t(615,y,label,12,MUTED),t(615,y+22,value,22,WHITE,'bold')]
     p += [t(25,190,'GitHub contribution calendar / UTC / trailing 12 months',12,MUTED)]
