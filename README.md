@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/studio.svg" alt="OXIDUS pixel research lab — animated terminal, server rack and night skyline" width="100%" />
+
 # Adam
 
 **Independent cybersecurity researcher and security tool builder, based in Morocco.**
